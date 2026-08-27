@@ -1,0 +1,57 @@
+.about-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(20, 30, 22, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  padding: 20px;
+}
+
+.about-us-container {
+  background: #FBFAF5;
+  max-width: 560px;
+  width: 100%;
+  border-radius: 4px;
+  padding: 40px 36px;
+  position: relative;
+  border-top: 4px solid #C97B4A;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.about-us-container h2 {
+  font-family: 'Fraunces', Georgia, serif;
+  color: #1B4332;
+  font-size: 1.7rem;
+  margin: 0 0 18px 0;
+}
+
+.about-us-container p {
+  color: #3A4A3E;
+  line-height: 1.65;
+  margin: 0 0 14px 0;
+  font-size: 0.98rem;
+}
+
+.about-us-container p:last-of-type {
+  margin-bottom: 0;
+}
+
+.about-close {
+  position: absolute;
+  top: 14px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  line-height: 1;
+  color: #6B7A6E;
+  cursor: pointer;
+  padding: 4px 8px;
+}
+
+.about-close:hover {
+  color: #1B4332;
+}

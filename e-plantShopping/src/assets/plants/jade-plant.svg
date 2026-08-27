@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300" viewBox="0 0 300 300">
+  <rect width="300" height="300" fill="#F2F0E6"/>
+  <circle cx="150" cy="170" r="90" fill="#5CA36B" opacity="0.25"/>
+  <path d="M150 220 C 150 160, 120 140, 100 90 M150 220 C 150 160, 180 140, 200 90 M150 220 C 150 150, 150 120, 150 70" stroke="#5CA36B" stroke-width="6" fill="none" stroke-linecap="round"/>
+  <ellipse cx="150" cy="235" rx="34" ry="10" fill="#8a6a4a" opacity="0.5"/>
+  <rect x="118" y="235" width="64" height="40" rx="4" fill="#C97B4A"/>
+  <text x="150" y="290" font-family="Inter, sans-serif" font-size="14" fill="#1B4332" text-anchor="middle">Jade Plant</text>
+</svg>
